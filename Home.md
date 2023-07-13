@@ -21,6 +21,7 @@ C不友好，上手困难，C#/Java太高级，在学高级东西之前还是要
 然后新建一个文件，把下面的这一坨东西复制进去，随便保存个地方，按键盘F5就可以让IDE把这一坨代码通过一个能把人类看得懂的英语代码翻译成电脑看得懂的语言的东西，叫“编译器”来生成一个.exe程序，然后运行。（在线的IDE的话，直接运行就行）
 ```cpp
 #include <iostream>
+#include <string>
 using namespace std;
 int main()
 {
